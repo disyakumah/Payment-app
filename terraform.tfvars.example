@@ -1,0 +1,18 @@
+aws_region    = "us-east-1"
+project_name  = "payment-app"
+environment   = "dev"
+
+# Network Configuration
+vpc_cidr             = "10.0.0.0/16"
+availability_zones   = ["us-east-1a", "us-east-1b"]
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.10.0/24", "10.0.20.0/24"]
+
+# Application Configuration
+container_image = "your-account.dkr.ecr.us-east-1.amazonaws.com/payment-app:latest"
+container_port  = 5000
+desired_count   = 2
+
+# Database Configuration
+db_name     = "paymentdb"
+db_username = "dbadmin"
